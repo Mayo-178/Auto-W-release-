@@ -1,0 +1,16 @@
+plugins {
+    id 'fabric-loom' version '1.14-SNAPSHOT'
+}
+
+version = '1.0.0'
+group = 'com.example.autocrit'
+
+dependencies {
+    minecraft "com.mojang:minecraft:1.21.11"
+    mappings "net.fabricmc:yarn:1.21.11+build.4:v2"
+    modImplementation "net.fabricmc:fabric-loader:0.18.4"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
